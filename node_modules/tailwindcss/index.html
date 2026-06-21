@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" class=" max-h-screen ">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+    <script src="java.js"></script>
+    <!-- <link rel="stylesheet" href="styles.css"> -->
+    <style>
+        */ a,
+        button {
+            cursor: pointer;
+        }
+        
+        @media(max-width:850px) {
+            #section-bg {
+                background-image: url('phone-bg.png');
+            }
+        }
+        
+        @media (max-width:850px) {
+            #menu {
+                opacity: 100;
+                position: absolute;
+                right: 0;
+            }
+            nav ul {
+                flex-direction: column;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                position: absolute;
+                left: -48px;
+                top: -28px;
+                background-color: white;
+                width: 100vw;
+                height: 100vh;
+            }
+            nav ul a li {
+                font-size: xx-large;
+                text-align: center;
+                width: 100vw;
+                padding: 5px;
+                color: black;
+                font-weight: 500;
+                transition: all.5s linear;
+                -webkit-transition: all.5s linear;
+                -moz-transition: all.5s linear;
+                -ms-transition: all.5s linear;
+                -o-transition: all.5s linear;
+                &:hover {
+                    background-color: rgb(43, 43, 43);
+                }
+            }
+            nav {
+                position: absolute;
+                opacity: 0;
+                transition: all .5s linear;
+                -webkit-transition: all .5s linear;
+                -moz-transition: all .5s linear;
+                -ms-transition: all .5s linear;
+                -o-transition: all .5s linear;
+            }
+        }
+        
+        #bars_img {
+            transition: all 1s linear;
+            -webkit-transition: all 1s linear;
+            -moz-transition: all 1s linear;
+            -ms-transition: all 1s linear;
+            -o-transition: all 1s linear;
+        }
+        /*  */
+        
+        .hover-underline-animation {
+            display: inline-block;
+            position: relative;
+        }
+        
+        .hover-underline-animation::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #0087ca;
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+        }
+        
+        .hover-underline-animation:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+        
+        #div_parent {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        @media (max-width:950px) {
+            #div_parent {
+                display: block;
+            }
+            #caught_sec {
+                min-width: 105vw;
+            }
+            main {
+                overflow: hidden;
+            }
+            #section-bg {
+                background-image: url("phone-bg.png");
+                position: absolute;
+                transform: translateY(75vh);
+                min-width: 100vw;
+                margin: 10px;
+            }
+            main {
+                margin-right: 0px;
+                margin-left: 5px;
+                padding-right: 0px;
+                padding-left: 0px;
+                max-width: 100vw;
+                overflow: hidden;
+            }
+        }
+        
+        @media (max-width:500px) {
+            #div_parent {
+                min-width: 100vw;
+            }
+        }
+    </style>
+</head>
+
+<body class=" bg-gray-100">
+    <header class="flex justify-between items-center m-2">
+        <div class="flex justify-center items-center  gap-12">
+            <div class=" ">
+                <h1 class=" text-4xl font-bold font-mono">Snap</h1>
+            </div>
+            <nav class=" ">
+                <ul class="flex  gap-10 width-fit navs items-center text-center">
+                    <a href="" class=" hover-underline-animation">
+                        <li class="font-serif text-gray-600   ">
+                            Features
+                        </li>
+                    </a>
+                    <a href="" class=" hover-underline-animation">
+                        <li class="font-serif text-gray-600   ">
+                            Company
+                        </li>
+                    </a>
+                    <a href="" class=" hover-underline-animation">
+                        <li class="font-serif text-gray-600   ">
+                            Careers
+                        </li>
+                    </a>
+                    <a href="" class=" hover-underline-animation">
+                        <li class="font-serif text-gray-600   ">
+                            About
+                        </li>
+                    </a>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+
+        <!-- <div class="flex gap-10 items-center justify-between" id="login">
+            <span class=" font-serif">
+               Login
+            </span>
+            <a href="">
+                <button class="border-2 rounded-2xl p-2 font-stretch-100%  hover:bg-black hover:text-white transition-all">
+                     Register
+                </button>
+            </a>
+        </div> -->
+
+        <div class=" absolute  right-0 opacity-0 top-5" id="menu">
+            <label for="check" class="cursor-pointer">
+                <img src="menu.svg" class="menu transition" alt="" onclick="drop_menu();" id="bars_img">
+            </label>
+            <input type="checkbox" class="opacity-0" name="" id="check">
+        </div>
+    </header>
+    <script src="java.js"></script>
+    <main class="  mt-10  mr-20 ml-20 p-.5  " style="height: 80vh;">
+        <div class="flex justify-evenly  items-center  " id="div_parent  ">
+            <div id="caught_sec">
+                <div>
+                    <span class="  text-6xl font-bold ">
+                         Make <br>
+                           <span class=" @md:text-5xl">remote work </span>
+                    </span>
+                </div>
+                <br>
+                <br>
+                <br>
+                <div>
+                    <p class="font-serif text-gray-600">
+                        Get your teamin sync, no matteryour location. <br> Streamline processe, create team rituals, and <br> watch productivy soar.
+                    </p>
+                </div>
+                <br>
+                <br>
+                <div class="h-fit w-fit bg-black text-white border-2 rounded-2xl pt-2 pr-6 pb-2 pl-6 text-center  cursor-pointer hover:bg-white hover:text-black transition">
+                    <div>
+                        <a href="" class="cursor-pointer">
+                            <button>
+                                Learn more
+                            </button>
+                        </a>
+                    </div>
+                </div>
+                <br>
+                <br>
+                <br>
+                <div>
+                    <div class="flex justify-start items-center gap-10">
+                        <span><img src="data.svg" alt="" class=" w-20"></span>
+                        <span><img src="audio.svg" alt="" class=" w-20"></span>
+                        <span><img src="meet.svg" alt="" class=" w-20"></span>
+                        <span><img src="maker.svg" alt="" class=" w-20"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="" id="section-bg" style="      background-repeat:no-repeat; background-position: center;      background-size: contain; background-image: url( ' desktop-bg.png ');height :80vh;width:50vw; ">
+            </div>
+        </div>
+        <script src="main.js"></script>
+    </main>
+</body>
+
+</html>
+
+</html>
